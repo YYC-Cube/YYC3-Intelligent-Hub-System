@@ -3,7 +3,7 @@ import type { Config } from 'tailwindcss';
 // YYC³ 集成中心系统 · 唯一真源映射层
 // 规范：色值只存在于 app/globals.css 的 CSS 变量中，此处仅做 hsl() 包装映射
 const config: Config = {
-  darkMode: ['class'],
+  darkMode: 'class',
   content: [
     './app/**/*.{js,ts,jsx,tsx,mdx}',
     './components/**/*.{js,ts,jsx,tsx,mdx}',
