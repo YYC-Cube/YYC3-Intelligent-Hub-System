@@ -151,5 +151,10 @@
     "typescript": "^5.9.3",
     "uuid": "^13.0.2",
     "vitest": "^5.0.5"
+  },
+  "pnpm": {
+    "overrides": {
+      "parse5": "^8.1.1"
+    }
   }
 }
